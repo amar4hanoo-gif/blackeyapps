@@ -1,0 +1,7 @@
+{
+  "ServerName": ".\\SQLEXPRESS",
+  "DatabaseName": "cooooo",
+  "UseWindowsAuth": true,
+  "UserName": "",
+  "Password": ""
+}
